@@ -1,111 +1,240 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name</title>
+  <title>Your Name — Undergrad Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <!-- HEADER / BIO -->
-    <header class="bio-section">
-      <div class="bio-text">
-        <h1>Your Name</h1>
-        <p class="subtitle">Software Engineer / Researcher · Your Organization</p>
-        <p>
-          Hi! I am a [your role] interested in [Topic A], [Topic B], and [Topic C].
-          Currently, I work on [brief description of your main focus].
-        </p>
-        <p>
-          Previously, I studied Computer Science at [University] and worked on
-          [notable past project or internship]. Feel free to reach out if you'd like
-          to collaborate!
-        </p>
-        <nav class="links">
-          <a href="mailto:you@example.com">Email</a> /
-          <a href="assets/cv.pdf" target="_blank">CV</a> /
-          <a href="https://github.com/yourusername" target="_blank">GitHub</a> /
-          <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a> /
-          <a href="https://scholar.google.com/" target="_blank">Google Scholar</a>
-        </nav>
+  <!-- TOP NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Your Name</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#projects">Projects</a>
+        <a href="#courses">Coursework</a>
+        <a href="#experience">Activities</a>
+        <a href="#education">Education</a>
+        <button id="theme-toggle" aria-label="Toggle theme" title="Switch Light/Dark Mode">☀</button>
       </div>
-      <div class="bio-photo">
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- HERO / ABOUT -->
+    <section id="about" class="hero">
+      <div class="hero-photo">
         <img src="images/profile.jpg" alt="Your Name" />
       </div>
-    </header>
+      <div class="hero-content">
+        <h1>Your Name</h1>
+        <p class="role">Undergraduate Student in Computer Science</p>
+        <p class="affiliation">Your University · Class of 2028</p>
+        <p class="bio">
+          Hi! I am an undergraduate Computer Science student at [University], passionate about 
+          <strong>full-stack development</strong>, <strong>machine learning</strong>, and 
+          <strong>distributed systems</strong>. I enjoy building practical software tools that solve 
+          everyday problems and learning how large-scale systems work under the hood.
+        </p>
+        <div class="social-buttons">
+          <a href="mailto:you@university.edu" class="btn">✉ Email</a>
+          <a href="https://github.com/yourusername" target="_blank" class="btn">⌘ GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" class="btn">in LinkedIn</a>
+          <a href="assets/resume.pdf" target="_blank" class="btn">📄 Resume</a>
+        </div>
+      </div>
+    </section>
 
-    <!-- NEWS -->
-    <section>
+    <!-- INTERNSHIP / STATUS CALLOUT BANNER -->
+    <div class="callout-banner">
+      <span class="callout-icon">💼</span>
+      <span>
+        I am currently seeking <strong>Summer 2027 Software Engineering / ML Internships</strong>. Feel free to reach out!
+      </span>
+    </div>
+
+    <!-- NEWS / UPDATES -->
+    <section id="news" class="section">
       <h2>News</h2>
-      <ul class="news-list">
-        <li><span class="date">[Nov 2026]</span> Launched my new open-source project on GitHub!</li>
-        <li><span class="date">[Aug 2026]</span> Started a new position as [Role] at [Company/Lab].</li>
-        <li><span class="date">[May 2026]</span> Graduated with a B.S./M.S. in [Major] from [University].</li>
-      </ul>
+      <div class="card-list" id="news-list">
+        <div class="row-card">
+          <span class="row-tag">Nov 2026</span>
+          <p>Won <strong>Best Overall Hack</strong> at [University Hackathon 2026] for building an AI study assistant!</p>
+        </div>
+        <div class="row-card">
+          <span class="row-tag">Sep 2026</span>
+          <p>Joined the <strong>[University] Robotics / AI Club</strong> as a Software Team Lead.</p>
+        </div>
+        <div class="row-card">
+          <span class="row-tag">Aug 2026</span>
+          <p>Started my Junior year at <strong>[University]</strong> majoring in Computer Science.</p>
+        </div>
+        <div class="row-card hidden-news">
+          <span class="row-tag">May 2026</span>
+          <p>Completed my Sophomore year with a <strong>3.92 GPA</strong> (Dean's List).</p>
+        </div>
+      </div>
+      <div class="show-more-wrap">
+        <button id="toggle-news-btn" class="btn btn-small">Show more ⌄</button>
+      </div>
     </section>
 
-    <!-- PROJECTS / PUBLICATIONS -->
-    <section>
-      <h2>Selected Projects & Publications</h2>
+    <!-- PROJECTS (Replaces Publications) -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="card-list">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/project1.png" alt="Project 1 Screenshot" />
+          </div>
+          <div class="project-body">
+            <div class="badges">
+              <span class="badge">Full-Stack Web</span>
+              <span class="badge badge-gold">🏆 1st Place Hackathon</span>
+            </div>
+            <h3>CourseFlow: Smart Degree & Schedule Planner</h3>
+            <p class="tech-stack">React · TypeScript · Python (FastAPI) · PostgreSQL</p>
+            <p class="project-desc">
+              Built a full-stack degree planner used by 200+ students to visualize prerequisite chains and auto-generate conflict-free semester schedules.
+            </p>
+            <div class="project-links">
+              <a href="#" class="btn btn-small">🌐 Live Demo</a>
+              <a href="#" class="btn btn-small">⌘ Code</a>
+              <a href="#" class="btn btn-small">🎥 Video</a>
+            </div>
+          </div>
+        </article>
 
-      <article class="project-card">
-        <div class="project-thumb">
-          <img src="images/project1.png" alt="Project 1 Thumbnail" />
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/project2.png" alt="Project 2 Screenshot" />
+          </div>
+          <div class="project-body">
+            <div class="badges">
+              <span class="badge">Machine Learning</span>
+            </div>
+            <h3>CampusSense: Real-Time Library Occupancy Tracker</h3>
+            <p class="tech-stack">PyTorch · OpenCV · Raspberry Pi · Next.js</p>
+            <p class="project-desc">
+              Trained a lightweight computer vision model on edge devices to estimate study room availability in real time without storing personal video data.
+            </p>
+            <div class="project-links">
+              <a href="#" class="btn btn-small">⌘ Code</a>
+              <a href="#" class="btn btn-small">📝 Write-up</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/project3.png" alt="Project 3 Screenshot" />
+          </div>
+          <div class="project-body">
+            <div class="badges">
+              <span class="badge">Systems</span>
+            </div>
+            <h3>MiniKV: Distributed Key-Value Store</h3>
+            <p class="tech-stack">Go · gRPC · Raft Consensus</p>
+            <p class="project-desc">
+              Implemented a fault-tolerant, replicated key-value storage engine supporting leader election, log compaction, and concurrent client reads/writes.
+            </p>
+            <div class="project-links">
+              <a href="#" class="btn btn-small">⌘ Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RELEVANT COURSEWORK (Replaces Teaching) -->
+    <section id="courses" class="section">
+      <h2>Relevant Coursework</h2>
+      <div class="card-list">
+        <div class="row-card">
+          <span class="row-tag">Fall 2026</span>
+          <p><strong>CS 3410</strong> — Operating Systems & Concurrency</p>
         </div>
-        <div class="project-info">
-          <h3><a href="#">Project Title: A Clean Subtitle Describing What It Does</a></h3>
-          <p class="authors"><strong>Your Name</strong>, Co-Author One, Co-Author Two</p>
-          <p class="venue">Conference / Showcase, 2026</p>
-          <p class="description">
-            A concise 2-sentence summary highlighting the problem you solved, your core approach, and the key result.
-          </p>
-          <div class="pill-links">
-            <a href="#">Project Page</a>
-            <a href="#">Code</a>
-            <a href="#">Paper</a>
-            <a href="#">Demo</a>
+        <div class="row-card">
+          <span class="row-tag">Fall 2026</span>
+          <p><strong>CS 3780</strong> — Introduction to Machine Learning</p>
+        </div>
+        <div class="row-card">
+          <span class="row-tag">Spring 2026</span>
+          <p><strong>CS 2110</strong> — Data Structures & Algorithms</p>
+        </div>
+        <div class="row-card">
+          <span class="row-tag">Spring 2026</span>
+          <p><strong>CS 2800</strong> — Discrete Structures & Probability</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & LEADERSHIP (Replaces Service) -->
+    <section id="experience" class="section">
+      <h2>Experience & Campus Involvement</h2>
+      <div class="card-list">
+        <div class="row-card">
+          <span class="row-tag">TA</span>
+          <p>Undergraduate Teaching Assistant — Intro to Python Programming (Fall 2026)</p>
+        </div>
+        <div class="row-card">
+          <span class="row-tag">Club</span>
+          <p>Technical Lead — Association for Computing Machinery (ACM) Student Chapter</p>
+        </div>
+        <div class="row-card">
+          <span class="row-tag">Hackathon</span>
+          <p>Logistics & Web Organizer — [University] Annual Hackathon 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="card-list">
+        <div class="edu-card">
+          <img src="images/university-logo.png" alt="University Logo" class="edu-logo" />
+          <div>
+            <h3>Your University</h3>
+            <p class="edu-degree">B.S. in Computer Science (Minor in Mathematics)</p>
+            <p class="edu-meta">Aug 2024 – May 2028 (Expected) · GPA: 3.92 / 4.00 · City, State</p>
           </div>
         </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-thumb">
-          <img src="images/project2.png" alt="Project 2 Thumbnail" />
-        </div>
-        <div class="project-info">
-          <h3><a href="#">Another Featured Project</a></h3>
-          <p class="authors"><strong>Your Name</strong></p>
-          <p class="venue">Personal / Open-Source Project, 2025</p>
-          <p class="description">
-            Built an end-to-end tool that automates [workflow], reducing latency by 40%.
-          </p>
-          <div class="pill-links">
-            <a href="#">GitHub</a>
-            <a href="#">Live Demo</a>
-          </div>
-        </div>
-      </article>
+      </div>
     </section>
 
-    <!-- EXPERIENCE / EDUCATION -->
-    <section>
-      <h2>Experience & Education</h2>
-      <ul class="timeline-list">
-        <li>
-          <div><strong>Organization / University</strong> — Role or Degree</div>
-          <span class="date">2024 – Present</span>
-        </li>
-        <li>
-          <div><strong>Previous Company / Lab</strong> — Software Engineering Intern</div>
-          <span class="date">Summer 2024</span>
-        </li>
-      </ul>
-    </section>
-
-    <footer>
-      <p>© 2026 Your Name · Built with HTML/CSS and hosted on GitHub Pages.</p>
+    <footer class="footer">
+      <p>© 2026 Your Name. Built with HTML & CSS.</p>
     </footer>
   </main>
+
+  <script>
+    // Light / Dark Mode Toggle
+    const toggleBtn = document.getElementById("theme-toggle");
+    const htmlEl = document.documentElement;
+    toggleBtn.addEventListener("click", () => {
+      const isDark = htmlEl.getAttribute("data-theme") === "dark";
+      htmlEl.setAttribute("data-theme", isDark ? "light" : "dark");
+      toggleBtn.textContent = isDark ? "☾" : "☀";
+    });
+
+    // Show More / Less News Toggle
+    const newsBtn = document.getElementById("toggle-news-btn");
+    const hiddenNews = document.querySelectorAll(".hidden-news");
+    let expanded = false;
+    newsBtn.addEventListener("click", () => {
+      expanded = !expanded;
+      hiddenNews.forEach(item => {
+        item.style.display = expanded ? "flex" : "none";
+      });
+      newsBtn.textContent = expanded ? "Show less ⌃" : "Show more ⌄";
+    });
+  </script>
 </body>
 </html>
